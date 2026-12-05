@@ -1,0 +1,16 @@
+Rapid BTC Call Sprint — candidates
+================================
+Research (~08:10 WIB / 01:10 UTC, 5 Dec 2026; sources: Finnhub/Binance, CoinDesk, CryptoPotato, CryptoNews):
+- BTC ~$44,000-45,250 after crashing to $42,000 on Binance (23:05 UTC 4 Dec) / $41,666 on Bitstamp — lowest since Feb 2024.
+- Down ~17% on the day, ~26% in a month, from ~$60,000 at the start of the week.
+- Trigger: NSA/CISA post-quantum cryptography warning (quantum panic), $3.62-4B liquidations in 24h, record $715.6M spot ETF outflows on 3 Dec.
+- The bounce: $42,000 printed, then buyers stepped in and BTC recovered to ~$45,250 within ~20 minutes.
+- Next support below: ~$40,000 holder-cost concentration; analysts eye $39,400-40,000 if $44,000 breaks.
+
+Candidates (one line each: direction + level + timeframe + short reason):
+A. Bitcoin bounces to $48,000 by Sunday — the $42,000 wick flushed $3.6B of leverage in one night, and the buyers who caught it aren't done yet.
+B. Bitcoin retests $40,000 by Monday — the quantum panic hasn't found a floor yet, and every bounce so far has been sold within the hour.
+C. Bitcoin reclaims $50,000 within 48 hours — $42,000 was a forced-selling low, not a fair price, and the ugliest wicks make the fastest recoveries.
+
+Chosen: A.
+Why: A is the only call already in motion — the $42,000 wick printed and buyers lifted BTC back to ~$45,250 within ~20 minutes, so $48,000 by Sunday is a modest extension of a bounce that has already started, not a hope. B just repeats the fear everyone already priced in, and C's $50,000 in 48 hours overreaches after a -17% day. A's reason is also the most concrete: a named level ($42,000), a named number ($3.6B flushed), a named timeframe (by Sunday).
